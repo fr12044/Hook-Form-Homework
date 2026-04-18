@@ -1,0 +1,26 @@
+.submitted-data {
+    display: grid;
+    gap: 12px;
+    padding: 24px;
+    background: #ffffff;
+    border: 1px solid #e0e6f1;
+    border-radius: 12px;
+}
+
+.submitted-data__title {
+    margin: 0;
+    font-size: 22px;
+}
+
+.submitted-data__row {
+    display: flex;
+    gap: 8px;
+}
+
+.submitted-data__label {
+    font-weight: 600;
+}
+
+.submitted-data__value {
+    color: #353535;
+}
